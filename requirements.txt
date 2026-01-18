@@ -1,0 +1,28 @@
+# YouTube Downloader - Required Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependency for downloading videos
+yt-dlp>=2024.1.0
+
+# Modern GUI (optional but recommended for better UI)
+customtkinter>=5.2.0
+
+# Note: The following are part of Python's standard library and don't need installation:
+# - tkinter (comes with Python on most systems)
+# - threading
+# - json
+# - re
+# - os
+# - sys
+# - pathlib
+# - datetime
+# - argparse
+# - webbrowser
+# - concurrent.futures
+# - typing
+
+# FFmpeg is also required for audio extraction and video merging
+# Install FFmpeg separately:
+# - Windows: Download from https://ffmpeg.org/download.html or use: winget install FFmpeg
+# - macOS: brew install ffmpeg
+# - Linux: sudo apt install ffmpeg (Debian/Ubuntu) or sudo dnf install ffmpeg (Fedora)
